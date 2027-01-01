@@ -23,7 +23,7 @@
   },
   "homepage": "https://github.com/yut0takagi/yut0takagi#readme",
   "devDependencies": {
-    "@qiita/qiita-cli": "^1.13.0",
+    "@qiita/qiita-cli": "^1.14.0",
     "zenn-cli": "^0.5.20"
   }
 }
